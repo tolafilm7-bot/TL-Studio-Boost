@@ -6,7 +6,7 @@
     <title>TL Studio Boost — ប្រមូត YouTube</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="សេវាកម្មប្រមូត 4,000 ម៉ោងទស្សនា និង 1,000 Subscribers YouTube ធានាសុវត្ថិភាព។ ទាក់ទងកម្ម៉ង់ផ្ទាល់តាម Telegram @TOLATHLANG។">
+    <meta name="description" content="សេវាកម្មប្រមូត 4,000 ម៉ោងទស្សនា និង 1,000 Subscribers YouTube តាមការ Live Original Views (200+ Subs) ត្រួតពិនិត្យ Channel សិន និង Add Manager។ ទាក់ទង @TOLATHLANG។">
     <meta name="keywords" content="TL Studio Boost, ប្រមូត YouTube, 4000 hours, 1000 subscribers, Monetize YouTube, Cambodia">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://tolafilm7-bot.github.io/YOUR_REPO_NAME/">
@@ -16,7 +16,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TL Studio Boost">
     <meta property="og:title" content="TL Studio Boost — ប្រមូត 4,000 ម៉ោង និង 1,000 Subscribers">
-    <meta property="og:description" content="កញ្ចប់ 4,000 ម៉ោង ($35) · 1,000 Subs ($15) · Combo Pack ($45)។ កម្ម៉ង់រហ័សតាម Telegram @TOLATHLANG។">
+    <meta property="og:description" content="កញ្ចប់ 4,000 ម៉ោង ($35) · 1,000 Subs ($15) · Combo Pack ($45) · Live 200+ Subs (Add Manager)។ ទាក់ទង @TOLATHLANG។">
     <meta property="og:url" content="https://tolafilm7-bot.github.io/YOUR_REPO_NAME/">
     <meta property="og:image" content="https://tolafilm7-bot.github.io/YOUR_REPO_NAME/photo_2026-12-28_08-47-29.jpg">
     <meta property="og:image:secure_url" content="https://tolafilm7-bot.github.io/YOUR_REPO_NAME/photo_2026-12-28_08-47-29.jpg">
@@ -36,7 +36,7 @@
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "TL Studio Boost",
-      "description": "សេវាកម្មប្រមូត 4,000 ម៉ោងទស្សនា និង 1,000 Subscribers YouTube",
+      "description": "សេវាកម្មប្រមូត 4,000 ម៉ោងទស្សនា និង 1,000 Subscribers YouTube តាមការ Live Original Views",
       "provider": {
         "@type": "Organization",
         "name": "TL Studio Boost",
@@ -84,7 +84,7 @@
             display: flex;
             align-items: center;
             gap: 16px;
-            margin-bottom: 24px;
+            margin-bottom: 14px;
             background-color: #161b22;
             padding: 20px;
             border-radius: 12px;
@@ -105,6 +105,21 @@
         .header-text p {
             font-size: 0.95rem;
             color: #8b949e;
+        }
+        .trust-strip {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+        .trust-item {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 10px 12px;
+            font-size: 0.85rem;
+            color: #c9d1d9;
+            text-align: center;
         }
         .packages {
             display: grid;
@@ -167,16 +182,40 @@
         .btn:hover { background-color: #2ea043; }
         .btn-blue { background-color: #1f6feb; margin-top: 8px; }
         .btn-blue:hover { background-color: #388bfd; }
-        .order-section {
+        .btn-copy {
+            background-color: #21262d;
+            border: 1px solid #30363d;
+            margin-top: 8px;
+        }
+        .btn-copy:hover { border-color: #58a6ff; }
+        .copy-status {
+            font-size: 0.85rem;
+            color: #3fb950;
+            margin-top: 8px;
+            min-height: 1.2em;
+        }
+        .order-section, .faq-section {
             background-color: #161b22;
             border: 1px solid #30363d;
             border-radius: 12px;
             padding: 20px;
+            margin-bottom: 20px;
         }
-        .order-section h3 {
+        .order-section h3, .faq-section h3 {
             color: #58a6ff;
-            margin-bottom: 14px;
+            margin-bottom: 12px;
             font-size: 1.15rem;
+        }
+        .note-box {
+            background-color: #0d1117;
+            border: 1px solid #30363d;
+            border-left: 3px solid #58a6ff;
+            border-radius: 6px;
+            padding: 10px 12px;
+            font-size: 0.85rem;
+            color: #c9d1d9;
+            margin-bottom: 14px;
+            line-height: 1.6;
         }
         .form-group { margin-bottom: 14px; }
         .form-group label {
@@ -198,6 +237,18 @@
             outline: none;
             border-color: #58a6ff;
         }
+        .payment-note {
+            font-size: 0.82rem;
+            color: #8b949e;
+            margin-top: 10px;
+        }
+        .faq-item {
+            border-top: 1px solid #30363d;
+            padding: 10px 0;
+        }
+        .faq-item:first-of-type { border-top: none; padding-top: 0; }
+        .faq-q { font-size: 0.92rem; font-weight: bold; color: #f0f6fc; margin-bottom: 4px; }
+        .faq-a { font-size: 0.86rem; color: #8b949e; line-height: 1.5; }
         .preview-sidebar {
             flex: 1;
             min-width: 280px;
@@ -276,8 +327,14 @@
             <img src="photo_2026-12-28_08-47-29.jpg" alt="TL Studio Boost Logo" class="logo">
             <div class="header-text">
                 <h1>TL Studio Boost</h1>
-                <p>សេវាកម្មប្រមូត 4,000 ម៉ោង និង 1,000 Subscribers YouTube ធានាសុវត្ថិភាព 100%</p>
+                <p>សេវាកម្ម Live Original Views យក 4,000 ម៉ោង និង 1,000 Subscribers ធានាសុវត្ថិភាព 100%</p>
             </div>
+        </div>
+
+        <div class="trust-strip">
+            <div class="trust-item">ទទួល Live ចាប់ពី 200+ Subs</div>
+            <div class="trust-item">ត្រួតពិនិត្យ Channel សិន</div>
+            <div class="trust-item">Add Manager (គ្មាន Password)</div>
         </div>
 
         <div class="packages">
@@ -286,7 +343,7 @@
                     <h2>4,000 ម៉ោងទស្សនា</h2>
                     <div class="price">$35</div>
                     <ul>
-                        <li>ម៉ោងទស្សនាធម្មជាតិ</li>
+                        <li>Live Original Views ពិត</li>
                         <li>ធានាការអនុម័ត 99% - 100%</li>
                         <li>មិនប៉ះពាល់ដល់ Channel</li>
                     </ul>
@@ -329,6 +386,9 @@
 
         <div class="order-section" id="orderForm">
             <h3>បំពេញព័ត៌មានដើម្បីកម្ម៉ង់ (Order Now)</h3>
+            <div class="note-box">
+                លក្ខខណ្ឌ Live: យើងត្រួតពិនិត្យ Channel សិនទើបទទួល (ចាប់ពី <strong>200 Subscribers</strong> ឡើងទៅ)។ មិនត្រូវការ Password ទេ—ត្រូវការតែ <strong>Add Manager</strong> មក Email របស់យើង (ផ្ញើ User/Email ទៅ Telegram <strong>@TOLATHLANG</strong>)។
+            </div>
             <form onsubmit="sendOrder(event)">
                 <div class="form-group">
                     <label for="packageSelect">ជ្រើសរើសកញ្ចប់សេវាកម្ម</label>
@@ -339,15 +399,37 @@
                     </select>
                 </div>
                 <div class="form-group">
+                    <label for="subStatus">ស្ថានភាព Subscribers របស់ Channel</label>
+                    <select id="subStatus">
+                        <option value="200+ Subscribers (គ្រប់លក្ខខណ្ឌ Live)">200+ Subscribers (គ្រប់លក្ខខណ្ឌ Live)</option>
+                        <option value="ក្រោម 200 Subscribers (សុំពិនិត្យជាមួយ @TOLATHLANG)">ក្រោម 200 Subscribers (សុំពិនិត្យជាមួយ @TOLATHLANG)</option>
+                    </select>
+                </div>
+                <div class="form-group">
                     <label for="channelLink">តំណភ្ជាប់ YouTube Channel (Link)</label>
                     <input type="text" id="channelLink" placeholder="ឧទាហរណ៍: https://www.youtube.com/@yourchannel" required>
                 </div>
                 <div class="form-group">
-                    <label for="customerName">ឈ្មោះ ឬលេខទំនាក់ទំនង</label>
+                    <label for="customerName">ឈ្មោះ ឬ Telegram / User សម្រាប់ទាក់ទង</label>
                     <input type="text" id="customerName" placeholder="បញ្ចូលឈ្មោះ ឬ Telegram របស់អ្នក" required>
                 </div>
                 <button type="submit" class="btn">បញ្ជូនការកម្ម៉ង់ទៅកាន់ Telegram</button>
+                <button type="button" class="btn btn-copy" onclick="copyOrderText()">ចម្លងសារកម្ម៉ង់ (Copy Order Text)</button>
+                <div class="copy-status" id="copyStatus"></div>
+                <p class="payment-note">ទូទាត់: ABA / KHQR / Wing — បន្ទាប់ពីផ្ញើ Order សូមផ្ញើ Slip និងសុំ Email ដើម្បី Add Manager តាម @TOLATHLANG។</p>
             </form>
+        </div>
+
+        <div class="faq-section">
+            <h3>សំណួរញឹកញាប់ (FAQ)</h3>
+            <div class="faq-item">
+                <div class="faq-q">ត្រូវការ Password Channel ទេ?</div>
+                <div class="faq-a">អត់ទេ។ ត្រូវការតែ Add Manager មក Email របស់យើង (ផ្ញើ User តាម Telegram @TOLATHLANG) ក្រោយត្រួតពិនិត្យ Channel រួច។</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">ហេតុអ្វីទទួល Live ចាប់ពី 200 Subscribers ឡើងទៅ?</div>
+                <div class="faq-a">ដើម្បីឱ្យការ Live Original Views រត់បានរលូន និងមានស្ថេរភាពតាម Channel ផ្ទាល់។</div>
+            </div>
         </div>
     </div>
 
@@ -377,13 +459,20 @@
             <div class="stat-note" id="hourNote">គ្រប់លក្ខខណ្ឌ 100%</div>
         </div>
         <div class="contact-box">
-            <p>ត្រូវការប្រឹក្សា ឬសួរព័ត៌មានបន្ថែម?</p>
+            <p>ត្រូវការប្រឹក្សា ឬសុំ Email សម្រាប់ Add Manager?</p>
             <a href="https://t.me/TOLATHLANG" target="_blank" class="btn btn-blue">ទាក់ទង Telegram ផ្ទាល់</a>
+            <button type="button" class="btn btn-copy" onclick="copyPageLink()">ចម្លង Link វេបសាយ</button>
         </div>
     </div>
 </div>
 
 <script>
+    function generateOrderId() {
+        const now = new Date();
+        const code = String(now.getTime()).slice(-4);
+        return `TL-${code}`;
+    }
+
     function selectPackage(pkgName, hours, subs) {
         const select = document.getElementById('packageSelect');
         select.value = pkgName;
@@ -440,13 +529,45 @@
         }
     }
 
+    function buildOrderMessage() {
+        const orderId = generateOrderId();
+        const pkg = document.getElementById('packageSelect').value;
+        const subStatus = document.getElementById('subStatus').value;
+        const link = document.getElementById('channelLink').value.trim() || '(មិនទាន់បំពេញ)';
+        const name = document.getElementById('customerName').value.trim() || '(មិនទាន់បំពេញ)';
+        return `សួស្តី! ខ្ញុំចង់កម្ម៉ង់សេវាកម្ម TL Studio Boost:\n- Order ID: ${orderId}\n- កញ្ចប់: ${pkg}\n- ស្ថានភាព Channel: ${subStatus}\n- Channel: ${link}\n- User/ឈ្មោះ: ${name}\n- សុំត្រួតពិនិត្យ Channel និង Email សម្រាប់ Add Manager`;
+    }
+
+    function copyOrderText() {
+        const msg = buildOrderMessage();
+        const statusEl = document.getElementById('copyStatus');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(msg).then(() => {
+                statusEl.textContent = 'បានចម្លងសាររួចរាល់ — អាច Paste ផ្ញើទៅ @TOLATHLANG';
+            }).catch(() => {
+                statusEl.textContent = 'សូមចុចបញ្ជូនកម្ម៉ង់ ឬ Copy ដោយដៃ';
+            });
+        } else {
+            statusEl.textContent = 'Browser មិនគាំទ្រ Copy អូតូ';
+        }
+    }
+
+    function copyPageLink() {
+        const statusEl = document.getElementById('copyStatus');
+        const url = window.location.href;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(() => {
+                statusEl.textContent = 'បានចម្លង Link វេបសាយរួចរាល់';
+            }).catch(() => {
+                statusEl.textContent = 'មិនអាចចម្លង Link បាន';
+            });
+        }
+    }
+
     function sendOrder(event) {
         event.preventDefault();
-        const pkg = document.getElementById('packageSelect').value;
-        const link = document.getElementById('channelLink').value;
-        const name = document.getElementById('customerName').value;
-        const text = `សួស្តី! ខ្ញុំចង់កម្ម៉ង់សេវាកម្ម TL Studio Boost:%0A- កញ្ចប់: ${encodeURIComponent(pkg)}%0A- Channel: ${encodeURIComponent(link)}%0A- ឈ្មោះ/ទំនាក់ទំនង: ${encodeURIComponent(name)}`;
-        window.open(`https://t.me/TOLATHLANG?text=${text}`, '_blank');
+        const msg = buildOrderMessage();
+        window.open(`https://t.me/TOLATHLANG?text=${encodeURIComponent(msg)}`, '_blank');
     }
 </script>
 
